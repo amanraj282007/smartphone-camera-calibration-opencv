@@ -1,0 +1,34 @@
+================================================================================
+SMARTPHONE CAMERA CALIBRATION REPORT  18 OPTIMAL VIEWS
+Candidate: Aman Raj | Subteam: ICS | Project Edhitha UAS Recruitment
+Smartphone Model: Samsung Galaxy A36 5G
+================================================================================
+
+1. SENSOR & OPTICAL PARAMETERS:
+   - Resolution               : 1600 x 1200 pixels
+   - Focal Length fx          : 1164.3637 px
+   - Focal Length fy          : 1161.4973 px
+   - Principal Point cx       : 802.3887 px (Offset: +2.39 px)
+   - Principal Point cy       : 601.4616 px (Offset: +1.46 px)
+   - Aspect Ratio (fx/fy)     : 1.00247 (Square pixels)
+   - Field of View (H x V)    : 68.98 deg x 54.64 deg
+
+2. BROWN-CONRADY LENS DISTORTION MODEL:
+   - Radial k1                : +0.172723
+   - Radial k2                : -0.418586
+   - Tangential p1            : -0.000308
+   - Tangential p2            : +0.000728
+   - Radial k3                : +0.000000
+
+3. ACCURACY & CONVERGENCE METRICS:
+   - Initial All-Views RMSE   : 0.9103 pixels
+   - Final Refined RMSE       : 0.6819 pixels (Sub-Pixel Accuracy)
+   - Mean Reprojection Error  : 0.6655 pixels
+   - Views Retained           : 18 / 33
+   - Total 3D-2D Point Pairs  : 882
+
+4. INTRINSIC CAMERA MATRIX K:
+   [   1164.3637,       0.0000,     802.3887]
+   [      0.0000,    1161.4973,     601.4616]
+   [      0.0000,       0.0000,       1.0000]
+================================================================================

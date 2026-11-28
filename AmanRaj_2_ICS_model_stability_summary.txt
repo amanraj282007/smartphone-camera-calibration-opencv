@@ -1,0 +1,25 @@
+Task 2: Lens Distortion Model Stability & Polynomial Order Verification
+Author: Aman Raj (Me) | Subteam: ICS | Samsung Galaxy A36 5G
+==============================================================================
+
+Theoretical Context:
+In camera calibration, higher-degree radial polynomials do not always equal superior
+geometric accuracy. High-order polynomial terms (r^6 with k3, or rational models)
+often induce Runge-phenomenon boundary oscillations and parameter cross-coupling.
+
+Empirical Results on 18 Clean Chessboard Views:
+---------------------------------------------------------------------------
+Model                          | RMS Error    | k1       | k2       | k3      
+---------------------------------------------------------------------------
+1-Param (k1 only)              | 0.9749     px | 0.0565   | 0.0000   | 0.0000  
+2-Param (k1, k2, fix k3=0) [Selected] | 0.6819     px | 0.1727   | -0.4186  | 0.0000  
+3-Param (k1, k2, k3 free)      | 0.6384     px | 0.2651   | -1.1182  | 1.4680  
+Rational (k1-k6 unconstrained) | 0.6354     px | 20.8171  | -178.3315 | 876.6502
+---------------------------------------------------------------------------
+
+Conclusion & Engineering Rationale:
+1. 1-Parameter (k1 only) under-fits the Samsung Galaxy A36 wide-angle lens (RMS = 0.975 px).
+2. 2-Parameter (k1, k2, fix k3=0) reaches optimal sub-pixel precision (RMS = 0.682 px)
+   while guaranteeing strictly monotonic radial mapping out to the corner boundaries.
+3. 3-Parameter and Rational models exhibit over-fitting with parameter explosion,
+   risking edge warping in aerial photogrammetric orthomosaics.

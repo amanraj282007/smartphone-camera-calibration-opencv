@@ -1,0 +1,140 @@
+{
+    "candidate": "Aman Raj",
+    "subteam": "Imagery & Cyber Systems (ICS)",
+    "project": "Edhitha UAS Recruitment Assignment - Task 2",
+    "device": "Samsung Galaxy A36 5G",
+    "method": "Technique 1: 18-Image Outlier Pruning",
+    "resolution": {
+        "width": 1600,
+        "height": 1200
+    },
+    "pattern_specs": {
+        "internal_corners": [
+            7,
+            7
+        ],
+        "square_size_mm": 50.0
+    },
+    "intrinsic_camera_matrix": {
+        "K": [
+            [
+                1164.36365650438,
+                0.0,
+                802.3886612849187
+            ],
+            [
+                0.0,
+                1161.4973370790597,
+                601.4616365498857
+            ],
+            [
+                0.0,
+                0.0,
+                1.0
+            ]
+        ],
+        "fx": 1164.36365650438,
+        "fy": 1161.4973370790597,
+        "cx": 802.3886612849187,
+        "cy": 601.4616365498857,
+        "aspect_ratio": 1.0024677795926151,
+        "fov_x_deg": 68.98362403221934,
+        "fov_y_deg": 54.63945338231645
+    },
+    "distortion_coefficients": {
+        "dist": [
+            0.17272287457001187,
+            -0.4185859702391414,
+            -0.0003075933639824751,
+            0.0007284188708377161,
+            0.0
+        ],
+        "k1": 0.17272287457001187,
+        "k2": -0.4185859702391414,
+        "p1": -0.0003075933639824751,
+        "p2": 0.0007284188708377161,
+        "k3": 0.0
+    },
+    "accuracy_metrics": {
+        "initial_all_views_rmse_px": 0.9103261649358102,
+        "final_refined_rmse_px": 0.6819303631782532,
+        "mean_reprojection_error_px": 0.6655036591821246,
+        "views_retained": 18,
+        "total_views_provided": 33,
+        "total_3d_2d_points": 882,
+        "per_image_errors_px": [
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.26 (1).jpeg",
+                "rmse_px": 0.5169002413749695
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.26.jpeg",
+                "rmse_px": 0.5709434151649475
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.27.jpeg",
+                "rmse_px": 0.4648157060146332
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.29 (3).jpeg",
+                "rmse_px": 0.639153003692627
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.30.jpeg",
+                "rmse_px": 0.9399393200874329
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.32 (2).jpeg",
+                "rmse_px": 0.6088426113128662
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.32.jpeg",
+                "rmse_px": 0.9369348287582397
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.33 (1).jpeg",
+                "rmse_px": 0.7448551058769226
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.33 (2).jpeg",
+                "rmse_px": 0.407900869846344
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.33.jpeg",
+                "rmse_px": 0.7391669154167175
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.34 (1).jpeg",
+                "rmse_px": 0.6077054738998413
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.34.jpeg",
+                "rmse_px": 0.44363313913345337
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.35 (2).jpeg",
+                "rmse_px": 0.8000302910804749
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.36 (1).jpeg",
+                "rmse_px": 0.6532304286956787
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.36 (2).jpeg",
+                "rmse_px": 0.6711705327033997
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.36 (3).jpeg",
+                "rmse_px": 0.679699182510376
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.36.jpeg",
+                "rmse_px": 0.7673377990722656
+            },
+            {
+                "file": "WhatsApp Image 2026-11-25 at 18.17.37.jpeg",
+                "rmse_px": 0.7868070006370544
+            }
+        ]
+    }
+}
